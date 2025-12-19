@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Success</title>
+    <link rel="stylesheet" href="payment-success.css">
+</head>
+<body>
+    
+    <div class="success-container" id="successCard">
+        <div class="success-card">
+            <div class="checkmark-circle">
+                <div class="checkmark">✓</div>
+            </div>
+            <h1>Payment Successful!</h1>
+            <p>Your order has been placed</p>
+        </div>
+    </div>
+
+    <!-- Program Section (Hidden Initially) -->
+    <div class="program-section" id="programSection" style="display: none;">
+        <h1 class="main-title">My Program and subscription</h1>
+        
+        <div class="program-cards">
+            <!-- Premium Plan Card -->
+            <div class="program-card">
+                <div class="card-header">
+                    <h2>Premium Plan</h2>
+                    <span class="trial-badge">14 Days Free Trail</span>
+                </div>
+                <h3 class="price">$39/Mon</h3>
+                
+                <div class="progress-chart">
+                    <p><strong>WEEKLY PROGRESS</strong></p>
+                    <p>Weight: -0.4 kg | Workouts: 5/7 | Steps: 56,700 | Calories: 12,320</p>
+                </div>
+                
+                <ul class="features">
+                    <li>✓ Access to advanced workouts</li>
+                    <li>✓ Group challenges</li>
+                    <li>✓ All Resources</li>
+                    <li>✓ Nutrition tracking</li>
+                    <li>✓ Trainer support</li>
+                </ul>
+                
+                <button class="start-button" onclick="window.location.href='programs.html'">Start program</button>
+            </div>
+
+            <!-- Weight Loss Program Card -->
+            <div class="program-card">
+                <div class="card-header">
+                    <img src="group running.jpg"width="100%" height="200px" alt="Weight Loss Program">
+                    <h2>Weight loss program</h2>
+                    <div class="rating">★★★★★</div>
+                </div>
+                
+                <div class="program-info">
+                    <p class="duration">30 days Duration Period</p>
+                    <h3 class="price">Rs.2,500/Month</h3>
+                    <p class="trainer">Trainer : Sofiya thompson</p>
+                </div>
+                
+                <div class="program-description">
+                    <h3>The weight loss Program - 2025</h3>
+                    <p>Shed fat, boost energy, and build lifelong healthy habits with our expertly designed Weight Loss Program. This plan is ideal for individuals aiming to burn calories efficiently, tone their body, and stay motivated throughout their journey.</p>
+                    
+                    <h4>Whats:Included</h4>
+                    <ul class="features">
+                        <li>✓ Daily Guided Workouts</li>
+                        <li>✓ Nutrition & Meal Plans</li>
+                        <li>✓ Weekly Progress Tracking</li>
+                        <li>✓ Motivational Challenges</li>
+                        <li>✓ Expert Tips & Coaching</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Show success card with animation
+        window.addEventListener('load', function() {
+            // After 3 seconds, hide success card and show program section
+            setTimeout(function() {
+                document.getElementById('successCard').style.opacity = '0';
+                document.getElementById('successCard').style.transform = 'scale(0.8)';
+                
+                setTimeout(function() {
+                    document.getElementById('successCard').style.display = 'none';
+                    document.getElementById('programSection').style.display = 'block';
+                    
+                    // Fade in program section
+                    setTimeout(function() {
+                        document.getElementById('programSection').style.opacity = '1';
+                    }, 100);
+                }, 500);
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>

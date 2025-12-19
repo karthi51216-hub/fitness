@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Success Card Styles */
+.success-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    transition: all 0.5s ease;
+}
+
+.success-card {
+    background: white;
+    padding: 60px 80px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    animation: slideIn 0.6s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.checkmark-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4CAF50, #45a049);
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scaleIn 0.5s ease-out 0.3s both;
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.4);
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.checkmark {
+    color: white;
+    font-size: 70px;
+    font-weight: bold;
+    animation: checkmark 0.5s ease-out 0.8s both;
+}
+
+@keyframes checkmark {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.success-card h1 {
+    color: #333;
+    font-size: 36px;
+    margin-bottom: 15px;
+    animation: fadeInUp 0.5s ease-out 1s both;
+}
+
+.success-card p {
+    color: #666;
+    font-size: 20px;
+    animation: fadeInUp 0.5s ease-out 1.2s both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Program Section Styles */
+.program-section {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.main-title {
+    text-align: center;
+    color: black;
+    font-size: 42px;
+    margin-bottom: 50px;
+ 
+}
+
+.program-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.program-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.card-header img{
+    border-radius: 20px;    
+}
+
+.card-header h2 {
+    font-size: 28px;
+    color: #333;
+}
+
+.trial-badge {
+    background: #2196F3;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.price {
+    color: #2196F3;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.progress-chart {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.progress-chart p {
+    color: #666;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.features {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.features li {
+    padding: 12px 0;
+    color: #333;
+    font-size: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.features li:last-child {
+    border-bottom: none;
+}
+
+.start-button {
+    width: 100%;
+    background: #ff5252;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.start-button:hover {
+    background: #ff1744;
+    transform: scale(1.02);
+    box-shadow: 0 5px 20px rgba(255, 82, 82, 0.4);
+}
+
+.rating {
+    color: #ffc107;
+    font-size: 24px;
+}
+
+.program-info {
+    background: #ff5252;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.duration {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.trainer {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.program-description {
+    margin-top: 30px;
+}
+
+.program-description h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.program-description h4 {
+    font-size: 20px;
+    color: #333;
+    margin: 20px 0 10px;
+}
+
+.program-description p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .program-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-title {
+        font-size: 32px;
+    }
+    
+    .success-card {
+        padding: 40px 30px;
+    }
+    
+    .success-card h1 {
+        font-size: 28px;
+    }
+}

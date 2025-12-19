@@ -1,0 +1,196 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(67, 65, 65);
+}
+.registration-container{
+    display: flex;
+    width: 900px;
+    height: 600px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #fff;
+}
+.image-section{
+    flex: 2;
+    background: url('workout.jpg') no-repeat center;
+    background-size: cover;
+    background-position: center;
+  position: relative;
+}
+
+.form-section{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+.form-card{
+    width: 100%;
+    max-width: 350px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.form-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.form-header h2{
+    font-size: 24px;
+    color: #333;
+}
+.close-btn{
+    font-size: 24px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.input-group{
+    margin-bottom: 15px;
+}
+.input-group input{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e22f2f;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+.input-group input:focus{
+    border-color:#ff6347;
+}
+.login-controls{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+       color: #ff6347;
+       padding: 10px 0;
+       margin: 20px 5px 0 0 0   ;
+ 
+}
+.login-controls a{
+    color: #6e6c6c;
+    text-decoration: none;
+    font-size: 14px;
+}
+.login-controls a:hover{
+    text-decoration: underline;
+}
+.login-btn{
+  
+    background-color: #ec5e45;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    padding: 10px 15px;
+    margin: 20px 0 0 0;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 15px;
+
+   text-transform: uppercase;
+}
+
+.login-btn:hover{
+    background-color: #e5533d;
+}
+.forgot-password{
+    font-size: 14px;
+    color: #6e6c6c;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.forgot-password:hover{
+    text-decoration: underline;
+}
+.separator{
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.separator hr{
+    flex-grow: 1;
+    border: none;
+    border-top: 1px solid #eb9f9f;
+}
+.sign-up-using{
+    padding: 0 10px;
+    font-size: 12px;
+    color: #999;
+}
+
+.social-login{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #e5533d;
+}
+.social-btn{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid ;
+    margin: 10px;
+    color: #dd6262;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.social-btn:hover{
+    background-color: #db4437;
+    border-color: #db4437;
+    color: #fff;
+}
+.create-account-link{
+    text-align: center;
+    font-size: 14px;
+    color: #414040;
+}
+.create-new-account{
+    color: #ff6347;
+    text-decoration: none;
+    font-weight: bold;
+   
+}
+.create-new-account:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 768px){
+    .registration-container{
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+    .image-section{
+        order: -1;
+        width: 100%;
+        height: 200px;
+    }
+    .form-section{
+        width: 100%;
+        padding: 30px  20px ;
+    }
+}

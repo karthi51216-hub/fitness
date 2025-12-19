@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - Personal Information</title>
+    <link rel="stylesheet" href="personal-information.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <button class="sidebar-btn active">Personal Information</button>
+            <button class="sidebar-btn" onclick="window.location.href='program section.html'">My Program</button>
+            <button class="sidebar-btn" onclick="window.location.href='password-manager.html'">Password Manager</button>
+            <button class="sidebar-btn" onclick="window.location.href='home.html'">Logout</button>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1>My Account</h1>
+            <div class="profile-section">
+                <div class="form-container">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="firstName" placeholder="First Name">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="lastName" placeholder="Last Name">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>E-mail</label>
+                        <input type="email" id="email" placeholder="Enter your e-mail">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" id="phone" placeholder="Phone Number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <input type="text" id="gender" placeholder="Gender">
+                    </div>
+
+                    <button class="update-btn">Update Change</button>
+                </div>
+
+                <div class="profile-image">
+                    <img src="men.jpg" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-fill form on Enter key
+        document.getElementById('firstName').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                this.value = 'Karthikeyan';
+                document.getElementById('lastName').focus();
+            }
+        });
+
+        document.getElementById('lastName').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                this.value = 'Kumar';
+                document.getElementById('email').focus();
+            }
+        });
+
+        document.getElementById('email').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                this.value = 'karthikeyan@example.com';
+                document.getElementById('phone').focus();
+            }
+        });
+
+        document.getElementById('phone').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                this.value = '+91 78679 80688';
+                document.getElementById('gender').focus();
+            }
+        });
+
+        document.getElementById('gender').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                this.value = 'Male';
+                document.querySelector('.update-btn').focus();
+            }
+        });
+
+       
+    </script>
+</body>
+</html>

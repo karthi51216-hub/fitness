@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wishlist</title>
+    <link rel="stylesheet" href="wishlist.css">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+      
+    <!-- Top nav -->
+  <header class="topbar" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <div class="brand">
+        <img src="fitness logo.jpg" alt="logo">
+      </div>
+
+      <div class="menu" role="navigation" aria-label="Main menu">
+        <a href="home.html" class="active">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="Tracking.html">Tracking</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+      <form class="search-wrap" role="search" aria-label="Search programs" onsubmit="return false">
+         
+        <input id="searchInput" type="search" placeholder="Search programs" aria-label="Search">
+       
+      </form>
+      <div class="nav-item-right" >
+        <div class="container">
+        <div class="user-account" onclick="toggleMenu()">
+        <img src="men.jpg" alt="User Avatar" class="avatar">
+  <span class="user-info"></span>
+        </div>
+            <div id="accountMenu" class="dropdown-menu">
+                <div class="menu-header">My Accounts</div>
+                <a href="personal-information.html">Personal Information</a>
+                <a href="program section.html">My program</a>
+                <a href="password-manager.html">Password Manager</a>
+                <a href="#">Logout</a>
+            </div>
+        </div>
+        <a href="wishlist.html" class="icon-link">
+                <svg xmlns="www.w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </a>
+            <a href="#" class="icon-link" id="bellIcon" onclick="toggleNotifications()">
+                <svg xmlns="www.w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-bell"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            </a>
+            
+            <!-- Notification Popup -->
+            <div id="notificationPopup" class="notification-popup">
+                <div class="notification-header">
+                    <h3>Program Notification Messages</h3>
+                    <button class="close-btn" onclick="toggleNotifications()">&times;</button>
+                </div>
+                <div class="notification-content">
+                    <div class="notification-item">
+                        <h4>1. New program Available</h4>
+                        <p class="notification-title">New program Alert!</p>
+                        <p class="notification-text">Advanced fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                    </div>
+                </div>
+            </div>
+      </div>    
+    </nav>
+  </header>
+
+<script src="notification.js"></script>
+
+
+  <div class="container">
+    <div class="page-title">
+      <h1>Whislist section</h1>
+
+    </div>
+    <section class="whislist" aria-label="Subscription wishlist">
+      <div class="whislist-header">
+        <div>My program</div>
+        <div>Names</div>
+        <div>Subscription</div>
+        <div>Start date</div>
+        <div>Subscription status</div>
+      </div>
+
+            <div class="whislist-row">
+        <div class="program-cell">
+          <img class="program-thumb" src="group running.jpg" alt="People running on track">
+          <div>
+            <div class="program-title">Weight loss program</div>
+          </div>
+    
+  <!-- Price -->
+        <div class="price">Rs. 2,500 <small>/ month</small></div>
+
+    
+        <div class="date">22 July 2025</div>
+        <div class="status-cell">
+          <a href="premium program.html"><button class="btn btn-primary" id="addSubBtn">Add subscription</button></a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+
+
+
+  <hr>
+    <!-- Footer -->
+  <footer>
+    <div class="footer-wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+      
+          <img class="brand-logo" src="fitness logo.jpg" alt="Fitness Center logo">
+        
+        </div>
+
+
+        <img class="footer-dumbbell" src="dumbbell.jpg" alt="Dumbbells image">
+      </div>
+
+      <!-- Grid columns -->
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About us</h4>
+          <ul class="footer-list">
+            <li><a href="#">Who we are</a></li>
+            <li><a href="#">Our mission</a></li>
+            <li><a href="#">How it works</a></li>
+            <li><a href="#">Success</a></li>
+            <li><a href="#">Courses</a></li>
+          </ul>
+     </div>
+
+        <div class="footer-col">
+          <h4>Quick links</h4>
+          <ul class="footer-list">
+            <li><a href="#">Browse</a></li>
+            <li><a href="#">Packages</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Feature</h4>
+          <ul class="footer-list">
+            <li>HIIT</li>
+            <li>Strength yoga</li>
+            <li>Cardio</li>
+            <li>Cycling</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact & social</h4>
+          <div class="contact-item">123 saik Street, Chennai, TN</div>
+          <div class="contact-item">+91-7867980-688</div>
+          <div class="contact-item">Fitness@Fitnesscenter.com</div>
+        
+        
+          <div class="social-row" aria-label="Social links">
+               <h4>Follow us On:</h4>
+            <a class="social-btn" href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a class="social-btn" href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a class="social-btn" href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+           <!-- Bottom legal -->
+      <div class="footer-bottom">
+        <div>© 2025 Fitness Center. All rights reserved.</div>
+        <div class="legal-links">
+          <a href="#">Terms & Conditions | Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    
+  </footer>
+
+
+
+
+   <script>
+
+    const addBtn = document.getElementById('addSubBtn');
+    const statusPill = document.getElementById('statusPill');
+
+    addBtn.addEventListener('click', () => {
+     
+      alert('Subscription added!');
+     
+      statusPill.textContent = 'Subscribed';
+      statusPill.style.background = '#e8f5e9';
+      statusPill.style.color = '#2e7d32';
+      statusPill.style.borderColor = '#a5d6a7';
+ 
+      addBtn.disabled = true;
+      addBtn.style.opacity = '0.7';
+      addBtn.textContent = 'Added';
+   
+      localStorage.setItem('fitness_subscribed', 'true');
+    });
+
+    
+     const was = localStorage.getItem('fitness_subscribed');
+     if (was === 'true') {
+       statusPill.textContent = 'Subscribed';
+       statusPill.style.background = '#e8f5e9';
+       statusPill.style.color = '#2e7d32';
+      statusPill.style.borderColor = '#a5d6a7';
+      addBtn.disabled = true;
+      addBtn.style.opacity = '0.7';
+       addBtn.textContent = 'Added';
+     }
+  </script>
+
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("accountMenu");
+    menu.classList.toggle("active");
+}
+
+window.onclick = function(event) {
+    if (!event.target.closest('.user-account')) {
+        var dropdowns = document.getElementsByClassName("dropdown-menu");
+        for (var i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains('active')) {
+                openDropdown.classList.remove('active');
+            }
+        }
+    }
+}
+</script>
+
+</body>
+</html>
